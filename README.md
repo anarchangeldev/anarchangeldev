@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/anarchangeldev/tokward"><img src="assets/tokward.svg" width="32%" alt="tokward: AI can use your tokens, but never sees them"></a>
-  <a href="https://github.com/anarchangeldev/matrikar"><img src="assets/matrikar.svg" width="32%" alt="Matrikář: finds ancestors in old parish registers"></a>
+  <a href="https://github.com/anarchangeldev/avitus"><img src="assets/avitus.svg" width="32%" alt="Avitus: finds ancestors in old parish registers"></a>
   <a href="https://www.anarchangel.cz/projects/jarvis"><img src="assets/jarvis.svg" width="32%" alt="Jarvis: gives Claude the voice of a dry butler"></a>
   <a href="https://www.anarchangel.cz/projects/tabule"><img src="assets/tabule.svg" width="32%" alt="Tabule: tells me which piece of work needs me"></a>
   <a href="https://www.anarchangel.cz/projects/sidequest"><img src="assets/sidequest.svg" width="32%" alt="Sidequest: an issue tracker for me and my AI agents"></a>
