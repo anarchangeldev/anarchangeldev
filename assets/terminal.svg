@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-label="A terminal with a locked vault. Three locks left."><style>text{font:600 26px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c1,.c2{transform-box:fill-box;transform-origin:left}
+.c1{animation:c1 10s steps(16) infinite}.c2{animation:c2 10s steps(11) infinite}
+.r1{animation:r1 10s steps(1) infinite}.c2p{animation:p2 10s steps(1) infinite}.r2,.cur{animation:r2 10s steps(1) infinite}
+.shake{transform-origin:100px 100px;animation:sh 10s linear infinite}
+@keyframes c1{0%,4%{transform:scaleX(0)}18%,100%{transform:none}}
+@keyframes r1{0%{opacity:0}22%{opacity:1}}
+@keyframes p2{0%{opacity:0}32%{opacity:1}}
+@keyframes c2{0%,36%{transform:scaleX(0)}48%,100%{transform:none}}
+@keyframes r2{0%{opacity:0}52%{opacity:1}}
+@keyframes sh{0%,21%,27%,51%,58%,100%{transform:none}22%,24%,26%,52%,54%,56%{transform:rotate(-5deg)}23%,25%,53%,55%,57%{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="330" rx="28" fill="#0d1017"/><rect x="1.5" y="1.5" width="1197" height="327" rx="27" fill="none" stroke="#2b3346" stroke-width="3"/><text class="c1p" x="56" y="92" fill="#5fe39a" textLength="15.6" xml:space="preserve">~</text><clipPath id="c1"><rect class="c1" x="86" y="58" width="249.6" height="46"/></clipPath><g clip-path="url(#c1)"><text class="" x="86" y="92" fill="#f3f1ea" textLength="249.6" xml:space="preserve">cat vault/letter</text></g><text class="c2p" x="56" y="212" fill="#5fe39a" textLength="15.6" xml:space="preserve">~</text><clipPath id="c2"><rect class="c2" x="86" y="178" width="171.6" height="46"/></clipPath><g clip-path="url(#c2)"><text class="" x="86" y="212" fill="#f3f1ea" textLength="171.6" xml:space="preserve">solve --all</text></g><text class="r1" x="56" y="142" fill="#f26bb5" textLength="561.6" xml:space="preserve">Permission denied. Three locks left.</text><text class="r2" x="56" y="262" fill="#ffb938" textLength="577.2" xml:space="preserve">Nice try. You have to do it yourself.</text><rect class="cur" x="649" y="236" width="16" height="32" fill="#ffb938"/><g transform="translate(930 62)"><g class="shake"><rect width="200" height="200" rx="28" fill="#b68cff"/><rect x="18" y="18" width="164" height="164" rx="18" fill="#0d1017"/><circle cx="100" cy="100" r="50" fill="#ffb938"/><circle cx="100" cy="86" r="13" fill="#0d1017"/><path d="M91 92h18l8 38H83z" fill="#0d1017"/></g></g></svg>
